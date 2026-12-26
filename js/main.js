@@ -65,7 +65,13 @@ function detail(){
      +`<div class="od-body">${sec(h.details,t.details)}${isO?sec(h.req,t.requirements)+sec(h.covered,t.covered)+(t.cta&&!shut?`<p class="lead cta">${esc(t.cta)}</p>`:'')+ctas:''}</div>`})+'</div>'
      +((i.photos||[]).length?`<div class="gal">${i.photos.map(p=>`<img src="${esc(U(p))}" alt="" loading="lazy">`).join('')}</div>`:'');
 }
-[lists,detail].forEach(safe);
+function practice(){
+  const box=$('practice-list'),items=DB.activities||[];if(!box||!items.length)return;
+  const R={cs:'Výsledek',en:'Outcome'};
+  box.innerHTML=items.map(a=>`<article class="card proj rv"><div class="card-img">${both(l=>`<img src="${esc(U(a.photo))}" alt="${esc(a[l].title)}" loading="lazy">`)}</div><div class="card-b">${both(l=>`<p class="when"><b>${esc(a[l].date)}</b><br>${esc(a[l].location)}</p><h3>${esc(a[l].title)}</h3><p>${esc(a[l].description)}</p><p class="result"><b>${R[l]}:</b> ${esc(a[l].result)}</p>`)}</div></article>`).join('');
+  $('practice').hidden=false;
+}
+[lists,detail,practice].forEach(safe);
 document.querySelectorAll('.sec-h,.band,.prose,.team,.contact,.pill,.soc-box').forEach(e=>e.classList.add('rv'));
 safe(reveal);
 }catch(e){console.error(e);root.classList.add('rv-off');}

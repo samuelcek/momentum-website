@@ -28,6 +28,11 @@ Statický web pro GitHub Pages. Žádný build, žádný server, stačí nahrát
 
 Texty se píší česky (`cs`) i anglicky (`en`). Pole `requirements` a `covered` jsou seznamy odrážek.
 
+## Stránka O nás
+
+- Fotky týmu: nahraj do `images/team/` a v `about/index.html` uprav podle komentáře u profilu.
+- Akce v sekci „Naše aktivity v praxi“: přidej do `activities` v `js/data.js`, fotky do `images/activities/`. Bez akcí je sekce skrytá.
+
 ## Vlastní doména momentumassociation.cz
 
 Soubor `CNAME` je připravený. V GitHubu: Settings, Pages, zdroj větev `main`, vlastní doména `momentumassociation.cz`, zapnout Enforce HTTPS. U registrátora domény nastav DNS podle aktuální dokumentace GitHubu ("Managing a custom domain for your GitHub Pages site").

@@ -28,5 +28,11 @@ const DATA={
        {slug:"digital-grit", status:"completed", hero:"images/projects/digital-grit/hero.jpg", location:"Brandýs nad Labem", dates:"1.-8. 6. 2026",
        photos:["images/projects/digital-grit/1.jpg","images/projects/digital-grit/2.jpg"], report:"reports/digital-grit.pdf",
        cs:{title:"Název", short:"Krátký popis", details:"Popis projektu."}, en:{title:"Title", short:"Short description", details:"Project description."}} */
+  ],
+  activities:[
+    /* Jen skutečné akce. Po přidání první se na stránce O nás zobrazí sekce „Naše aktivity v praxi“.
+       {photo:"images/activities/nazev.jpg",
+        cs:{date:"datum", location:"místo", title:"Název", description:"Stručný popis.", result:"Výsledek aktivity."},
+        en:{date:"date", location:"place", title:"Title", description:"Short description.", result:"Outcome."}}, */
   ]
 };
