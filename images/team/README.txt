@@ -1,1 +1,1 @@
-Fotky týmu: images/team/<jmeno-prijmeni>.jpg (na výšku, poměr 4:5)
+Portréty týmu: images/team/<jmeno-prijmeni>.jpg (čtverec). Cestu pak doplň do portraits v js/data.js.
