@@ -29,10 +29,12 @@ const DATA={
        photos:["images/projects/digital-grit/1.jpg","images/projects/digital-grit/2.jpg"], report:"reports/digital-grit.pdf",
        cs:{title:"Název", short:"Krátký popis", details:"Popis projektu."}, en:{title:"Title", short:"Short description", details:"Project description."}} */
   ],
+  /* Portréty týmu na stránce O nás: doplň cestu, např. "images/team/samuel-jasensky.jpg". Prázdné = iniciály. */
+  portraits:{samuel:"", tereza:"", vasyl:"", edgar:""},
   activities:[
-    /* Jen skutečné akce. Po přidání první se na stránce O nás zobrazí sekce „Naše aktivity v praxi“.
-       {photo:"images/activities/nazev.jpg",
-        cs:{date:"datum", location:"místo", title:"Název", description:"Stručný popis.", result:"Výsledek aktivity."},
-        en:{date:"date", location:"place", title:"Title", description:"Short description.", result:"Outcome."}}, */
+    /* Jen skutečné místní akce. První se ukáže na stránce O nás i jako aktualita na úvodu.
+       {photo:"images/activities/nazev.jpg", link:"reports/vystup.pdf",
+        cs:{date:"měsíc a rok", location:"místo", title:"Název", role:"Role spolku.", description:"Co účastníci dělali.", result:"Co vytvořili nebo se naučili.", linkLabel:"Výstup"},
+        en:{date:"month and year", location:"place", title:"Title", role:"Our role.", description:"What participants did.", result:"What they made or learnt.", linkLabel:"Output"}}, */
   ]
 };

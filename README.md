@@ -28,10 +28,11 @@ Statický web pro GitHub Pages. Žádný build, žádný server, stačí nahrát
 
 Texty se píší česky (`cs`) i anglicky (`en`). Pole `requirements` a `covered` jsou seznamy odrážek.
 
-## Stránka O nás
+## Úvod a O nás
 
-- Fotky týmu: nahraj do `images/team/` a v `about/index.html` uprav podle komentáře u profilu.
-- Akce v sekci „Naše aktivity v praxi“: přidej do `activities` v `js/data.js`, fotky do `images/activities/`. Bez akcí je sekce skrytá.
+- Portréty týmu: soubor do `images/team/`, cestu doplň do `portraits` v `js/data.js`.
+- Fotky na stránkách: `images/foto/` (WebP ve více šířkách), ořez a popisky v `index.html` a `about/index.html`.
+- Místní akce: přidej do `activities` v `js/data.js`. Bez akcí je sekce i aktualita na úvodu skrytá.
 
 ## Vlastní doména momentumassociation.cz
 

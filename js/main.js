@@ -66,12 +66,23 @@ function detail(){
      +((i.photos||[]).length?`<div class="gal">${i.photos.map(p=>`<img src="${esc(U(p))}" alt="" loading="lazy">`).join('')}</div>`:'');
 }
 function practice(){
-  const box=$('practice-list'),items=DB.activities||[];if(!box||!items.length)return;
-  const R={cs:'Výsledek',en:'Outcome'};
-  box.innerHTML=items.map(a=>`<article class="card proj rv"><div class="card-img">${both(l=>`<img src="${esc(U(a.photo))}" alt="${esc(a[l].title)}" loading="lazy">`)}</div><div class="card-b">${both(l=>`<p class="when"><b>${esc(a[l].date)}</b><br>${esc(a[l].location)}</p><h3>${esc(a[l].title)}</h3><p>${esc(a[l].description)}</p><p class="result"><b>${R[l]}:</b> ${esc(a[l].result)}</p>`)}</div></article>`).join('');
-  $('practice').hidden=false;
+  const items=DB.activities||[];if(!items.length)return;
+  const R={cs:['Naše role','Výsledek'],en:['Our role','Outcome']};
+  const item=a=>`<article class="card proj">${a.photo?`<div class="card-img"><img src="${esc(U(a.photo))}" alt="" loading="lazy"></div>`:''}<div class="card-b">${both(l=>{const t=a[l];return `<p class="when"><b>${esc(t.date)}</b><br>${esc(t.location)}</p><h3>${esc(t.title)}</h3><p><b>${R[l][0]}:</b> ${esc(t.role)}</p><p>${esc(t.description)}</p><p><b>${R[l][1]}:</b> ${esc(t.result)}</p>${a.link?`<a class="more" href="${esc(U(a.link))}">${esc(t.linkLabel)}</a>`:''}`})}</div></article>`;
+  const box=$('practice-list');if(box){box.innerHTML=items.map(item).join('');$('practice').hidden=false;}
+  const n=$('news-box');if(n){n.innerHTML=both(l=>`<p><b>${esc(items[0][l].date)} · ${esc(items[0][l].title)}</b> <a class="more" href="/about/#practice">${l==='cs'?'Číst zprávu':'Read more'}</a></p>`);$('news').hidden=false;}
 }
-[lists,detail,practice].forEach(safe);
+function portraits(){
+  document.querySelectorAll('[data-portrait]').forEach(e=>{const p=(DB.portraits||{})[e.dataset.portrait];
+    if(p){e.innerHTML=`<img src="${esc(U(p))}" alt="${esc(e.dataset.name)}">`;e.removeAttribute('aria-hidden');}});
+}
+function localize(){
+  const l=root.lang==='en'?'en':'cs';
+  document.querySelectorAll('img[data-alt-en]').forEach(i=>i.alt=i.dataset[l==='en'?'altEn':'altCs']);
+  const t=document.body.dataset.titleEn;if(t){if(!document.body.dataset.titleCs)document.body.dataset.titleCs=document.title;document.title=l==='en'?t:document.body.dataset.titleCs;}
+}
+[lists,detail,practice,portraits,localize].forEach(safe);
+if(lb)lb.addEventListener('click',()=>safe(localize));
 document.querySelectorAll('.sec-h,.band,.prose,.team,.contact,.pill,.soc-box').forEach(e=>e.classList.add('rv'));
 safe(reveal);
 }catch(e){console.error(e);root.classList.add('rv-off');}
