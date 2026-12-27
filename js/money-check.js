@@ -12,16 +12,16 @@ const UI={
 cs:{h:'Money Check',lead:'Poznáš drahou splátku, falešnou zprávu nebo slevu, která se nevyplatí?',facts:['15 situací','Bez časového limitu','Kalkulačka povolena'],
  pick:'Vyber si trasu',age:'Věk je jen doporučení. Vyber si situace, které tě zajímají.',ages:['13–17 let','18+'],
  desc:['Brigády, hry, bazary a první předplatné.','Nájem, úroky, výpadek příjmu a podvodné telefonáty.'],
- set:'Sada',setPick:'Vyber sadu',play:n=>`Hrát sadu ${n}`,shelf:'Který odznak získáš?',shelfP:'Každá správná odpověď je za bod. Chyba hru nekončí, hned zjistíš proč.',pts:'bodů',
- res:'Rozehraná hra',resP:(t,r,i)=>`${t}, sada ${r}, otázka ${i} z 15`,cont:'Pokračovat',again:'Začít znovu',del:'Smazat data',last:'Poslední výsledek',lastP:(t,r,s)=>`${t}, sada ${r}, ${s} z 15`,show:'Zobrazit výsledek',
- store:'Hra si v tomto prohlížeči pamatuje rozehrané kolo a číslo příští sady. Nic se neodesílá.',nostore:'Prohlížeč ukládání nepovolil. Kolo dohraješ normálně, po zavření stránky se ale neuloží.',
- repT:'Máš rozehranou hru',repP:'Nová hra ji nahradí.',repY:'Začít novou hru',delT:'Smazat uložená data?',delP:'Zmizí rozehraná hra, poslední výsledek i číslo příští sady.',delY:'Smazat data',no:'Zpět',
+ setPick:'Vyber si kolo',play:'Spustit kolo',shelf:'Který odznak získáš?',shelfP:'Každá správná odpověď je za bod. Chyba hru nekončí, hned zjistíš proč.',pts:'bodů',
+ res:'Rozehraná hra',resP:(t,r,i)=>`${t}: ${r}, otázka ${i} z 15`,cont:'Pokračovat',again:'Začít znovu',del:'Smazat data',last:'Poslední výsledek',lastP:(t,r,s)=>`${t}: ${r}, ${s} z 15`,show:'Zobrazit výsledek',
+ store:'Hra si v tomto prohlížeči pamatuje rozehrané kolo a to, které přijde příště. Nic se neodesílá.',nostore:'Prohlížeč ukládání nepovolil. Kolo dohraješ normálně, po zavření stránky se ale neuloží.',
+ repT:'Máš rozehranou hru',repP:'Nová hra ji nahradí.',repY:'Začít novou hru',delT:'Smazat uložená data?',delP:'Zmizí rozehraná hra, poslední výsledek i přehled, které kolo je na řadě.',delY:'Smazat data',no:'Zpět',
  menu:'Menu hry',q:(i,n)=>`Otázka ${i} z ${n}`,train:'Trénink chyb',model:'Modelová zpráva',hint:'Kliknutím odpověď rovnou potvrdíš.',ok:'Správně!',bad:'Tentokrát ne.',right:'Správná odpověď:',yours:'Tvoje odpověď:',next:'Další otázka',fin:'Zobrazit výsledek',finT:'Dokončit trénink',
  streak:n=>`${n} správně v řadě`,half:{5:'První pětka je za tebou.',10:'Deset situací hotovo, zbývá posledních pět.'},score:(a,b)=>`${a} z ${b} správně`,good:'správně',wrong:'chybně',now:'právě hraješ',
  rec:'Účtenka',tags:'Porovnání nabídek',
- rTitle:'Tvůj odznak',rSet:(t,r)=>`${t}, sada ${r}`,rNote:'Výsledek platí pro těchto 15 situací.',areas:'Jak ti šly oblasti',strong:'Silná oblast',strongP:x=>`Tady máš všechno správně: ${x}.`,all:'Všech pět oblastí máš bez chyby.',
+ rTitle:'Tvůj odznak',rSet:(t,r)=>`${t}: ${r}`,rNote:'Výsledek platí pro těchto 15 situací.',areas:'Jak ti šly oblasti',strong:'Silná oblast',strongP:x=>`Tady máš všechno správně: ${x}.`,all:'Všech pět oblastí máš bez chyby.',
  start:'Začni tady',why:'Jak na to',tip:'Tip k oblasti',week:'Úkol na příštích 7 dní',bonus:'Bonusová výzva',bonusP:'Vyber jednu situaci ze hry a změň v ní částku nebo podmínku. Spočítej nový výsledek a dej otázku kamarádovi.',
- drill:n=>`Procvičit chyby (${n})`,nextSet:n=>`Hrát sadu ${n}`,change:'Změnit trasu',wrap:'Máš za sebou třetí sadu. Příště začneš znovu první.',
+ drill:n=>`Procvičit chyby (${n})`,nextSet:n=>`Další kolo: ${n}`,change:'Změnit trasu',wrap:n=>`Tohle bylo poslední kolo trasy. Příště začneš znovu od prvního: ${n}.`,
  dRes:(a,b)=>`Trénink dokončen: ${a} z ${b} správně`,dKeep:s=>`Původní skóre ${s} z 15 i odznak zůstávají.`,
  tips:'Tipy pro všech pět oblastí',rev:'Všechny odpovědi',revP:'Rozklikni situaci a uvidíš řešení.',
  sh:'Pochlub se ve Stories',shP:'Obrázek obsahuje jen odznak, body a adresu hry.',shGo:'Sdílet na Stories',shDl:'Stáhnout obrázek',shLink:'Sdílet odkaz na hru',shHint:'V nabídce telefonu vyber Instagram a potom Stories. Odkaz na hru přidáš nálepkou Odkaz.',shHintPc:'Stáhni si obrázek, pošli ho do telefonu a přidej do Stories. Odkaz na hru přidáš nálepkou Odkaz.',copied:'Odkaz je zkopírovaný.',copyMan:'Odkaz na hru:',shErr:'Obrázek se nepodařilo připravit. Odkaz na hru sdílet můžeš.',shAlt:(t,s)=>`Náhled obrázku pro Stories: ${t}, ${s} z 15`,
@@ -29,16 +29,16 @@ cs:{h:'Money Check',lead:'Poznáš drahou splátku, falešnou zprávu nebo slevu
 en:{h:'Money Check',lead:'Can you spot an expensive instalment, a fake message or a discount that doesn’t pay off?',facts:['15 situations','No time limit','Calculator allowed'],
  pick:'Choose your track',age:'The age is only a recommendation. Pick the situations that interest you.',ages:['Ages 13–17','18+'],
  desc:['Part-time jobs, games, second-hand deals and first subscriptions.','Rent, interest, loss of income and scam calls.'],
- set:'Set',setPick:'Choose a set',play:n=>`Play set ${n}`,shelf:'Which badge will you earn?',shelfP:'Every correct answer is worth a point. A mistake doesn’t end the game, you find out why straight away.',pts:'points',
- res:'Game in progress',resP:(t,r,i)=>`${t}, set ${r}, question ${i} of 15`,cont:'Continue',again:'Start again',del:'Delete data',last:'Last result',lastP:(t,r,s)=>`${t}, set ${r}, ${s} out of 15`,show:'Show result',
- store:'The game remembers your round in progress and the number of the next set in this browser. Nothing is sent anywhere.',nostore:'Your browser didn’t allow saving. You can finish the round as usual, but it won’t be kept after you close the page.',
- repT:'You have a game in progress',repP:'A new game will replace it.',repY:'Start a new game',delT:'Delete saved data?',delP:'This removes the game in progress, the last result and the number of the next set.',delY:'Delete data',no:'Back',
+ setPick:'Choose a round',play:'Start the round',shelf:'Which badge will you earn?',shelfP:'Every correct answer is worth a point. A mistake doesn’t end the game, you find out why straight away.',pts:'points',
+ res:'Game in progress',resP:(t,r,i)=>`${t}: ${r}, question ${i} of 15`,cont:'Continue',again:'Start again',del:'Delete data',last:'Last result',lastP:(t,r,s)=>`${t}: ${r}, ${s} out of 15`,show:'Show result',
+ store:'The game remembers your round in progress and which round comes next in this browser. Nothing is sent anywhere.',nostore:'Your browser didn’t allow saving. You can finish the round as usual, but it won’t be kept after you close the page.',
+ repT:'You have a game in progress',repP:'A new game will replace it.',repY:'Start a new game',delT:'Delete saved data?',delP:'This removes the game in progress, the last result and the record of which round comes next.',delY:'Delete data',no:'Back',
  menu:'Game menu',q:(i,n)=>`Question ${i} of ${n}`,train:'Practising mistakes',model:'Fictional message',hint:'Clicking an answer confirms it straight away.',ok:'Correct!',bad:'Not this time.',right:'Correct answer:',yours:'Your answer:',next:'Next question',fin:'Show result',finT:'Finish practice',
  streak:n=>`${n} correct in a row`,half:{5:'The first five are behind you.',10:'Ten situations done, the last five to go.'},score:(a,b)=>`${a} of ${b} correct`,good:'correct',wrong:'incorrect',now:'current question',
  rec:'Receipt',tags:'Comparing offers',
- rTitle:'Your badge',rSet:(t,r)=>`${t}, set ${r}`,rNote:'The result applies to these 15 situations.',areas:'How you did in each area',strong:'Strong area',strongP:x=>`You got everything right here: ${x}.`,all:'You have no mistakes in any of the five areas.',
+ rTitle:'Your badge',rSet:(t,r)=>`${t}: ${r}`,rNote:'The result applies to these 15 situations.',areas:'How you did in each area',strong:'Strong area',strongP:x=>`You got everything right here: ${x}.`,all:'You have no mistakes in any of the five areas.',
  start:'Start here',why:'How to solve it',tip:'Tip for this area',week:'Your task for the next 7 days',bonus:'Bonus challenge',bonusP:'Pick one situation from the game and change an amount or a condition. Work out the new result and give the question to a friend.',
- drill:n=>`Practise mistakes (${n})`,nextSet:n=>`Play set ${n}`,change:'Change track',wrap:'You have finished the third set. Next time you start again with the first one.',
+ drill:n=>`Practise mistakes (${n})`,nextSet:n=>`Next round: ${n}`,change:'Change track',wrap:n=>`That was the last round of this track. Next time you start again from the first one: ${n}.`,
  dRes:(a,b)=>`Practice finished: ${a} of ${b} correct`,dKeep:s=>`Your original score of ${s} out of 15 and your badge stay the same.`,
  tips:'Tips for all five areas',rev:'All answers',revP:'Open a situation to see the solution.',
  sh:'Show it off in Stories',shP:'The picture contains only your badge, points and the game’s address.',shGo:'Share to Stories',shDl:'Download picture',shLink:'Share a link to the game',shHint:'In your phone’s menu choose Instagram and then Stories. Add a link to the game with the Link sticker.',shHintPc:'Download the picture, send it to your phone and add it to Stories. Add a link to the game with the Link sticker.',copied:'The link has been copied.',copyMan:'Link to the game:',shErr:'The picture could not be prepared. You can still share the link to the game.',shAlt:(t,s)=>`Preview of the Stories picture: ${t}, ${s} out of 15`,
@@ -59,6 +59,7 @@ const ic=(p,c)=>`<svg class="mc-i${c?' '+c:''}" viewBox="0 0 24 24" aria-hidden=
 const shuffle=()=>{const a=[0,1,2,3];for(let i=3;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]];}return a;};
 const byId={};D.questions.forEach(q=>byId[q.id]=q);
 const setOf=(t,r)=>D.questions.filter(q=>q.track===t&&q.round===r);
+const setName=(t,r)=>D.sets[L()][t][r-1];
 const isInt=(n,a,b)=>Number.isInteger(n)&&n>=a&&n<=b;
 
 /* ---------- state ---------- */
@@ -93,10 +94,10 @@ const btn=(act,label,cls,icon,extra)=>`<button type="button" class="mc-btn ${cls
 
 function home(){
   const u=U(),l=L(),g=S.game,open=g&&g.ans.length<15;
-  const saved=g?`<section class="mc-saved" aria-label="${open?u.res:u.last}"><div><strong>${open?u.res:u.last}</strong><p>${nb(open?u.resP(D.tracks[l][g.track],g.round,g.ans.length+1):u.lastP(D.tracks[l][g.track],g.round,total()))}</p></div><div class="mc-row">${open?btn('resume',u.cont,'sun','next')+btn('restart',u.again,'ghost'):btn('result',u.show,'sun','next')}${btn('ask-delete',u.del,'ghost')}</div></section>`:'';
+  const saved=g?`<section class="mc-saved" aria-label="${open?u.res:u.last}"><div><strong>${open?u.res:u.last}</strong><p>${nb(open?u.resP(D.tracks[l][g.track],setName(g.track,g.round),g.ans.length+1):u.lastP(D.tracks[l][g.track],setName(g.track,g.round),total()))}</p></div><div class="mc-row">${open?btn('resume',u.cont,'sun','next')+btn('restart',u.again,'ghost'):btn('result',u.show,'sun','next')}${btn('ask-delete',u.del,'ghost')}</div></section>`:'';
   const track=t=>{const n=pickSet[t];return `<article class="mc-track t${t}"><div class="mc-track-h"><span class="mc-age">${u.ages[t]}</span>${TR[t]}</div><h3>${nb(D.tracks[l][t])}</h3><p>${nb(u.desc[t])}</p>
-    <div class="mc-sets" role="radiogroup" aria-label="${u.setPick}">${[1,2,3].map(r=>`<button type="button" role="radio" aria-checked="${r===n}" tabindex="${r===n?0:-1}" data-act="set" data-t="${t}" data-r="${r}">${u.set} ${r}</button>`).join('')}</div>
-    <button type="button" class="mc-btn play" data-act="play" data-t="${t}"><span>${u.play(n)}</span>${ic(I.next)}</button></article>`;};
+    <p class="mc-setl" id="mc-sl${t}">${u.setPick}</p><div class="mc-sets" role="radiogroup" aria-labelledby="mc-sl${t}">${[1,2,3].map(r=>`<button type="button" role="radio" aria-checked="${r===n}" tabindex="${r===n?0:-1}" data-act="set" data-t="${t}" data-r="${r}"><i></i><span>${nb(setName(t,r))}</span></button>`).join('')}</div>
+    <button type="button" class="mc-btn play" data-act="play" data-t="${t}"><span>${u.play}</span>${ic(I.next)}</button></article>`;};
   paint(`<div class="mc-home"><div class="mc-hero"><div><h1 data-focus>${u.h}</h1><p class="mc-lead">${nb(u.lead)}</p><ul class="mc-facts"><li>${ic(I.list)}${u.facts[0]}</li><li>${ic(I.clock)}${u.facts[1]}</li><li>${ic(I.calc)}${u.facts[2]}</li></ul></div><img class="mc-art" src="${ART}" alt="" width="520" height="430"></div>
     ${saved}<h2 class="mc-h">${u.pick}</h2><p class="mc-sub">${nb(u.age)}</p><div class="mc-tracks">${track(0)}${track(1)}</div>
     <div class="mc-shelf"><div><h2 class="mc-h">${nb(u.shelf)}</h2><p class="mc-sub">${nb(u.shelfP)}</p></div><ul>${D.ranks.map((r,i)=>`<li>${MONEY_CHECK_BADGE(i,96)}<b>${nb(r[l][0])}</b><small>${r.min===15?'15':r.min+'–'+(D.ranks[i+1].min-1)} ${u.pts}</small></li>`).join('')}</ul></div>
@@ -154,10 +155,10 @@ function results(focus){
   const weak=[3,0,2,1,4].reduce((b,c)=>by[c]<by[b]?c:b,3),miss=list.find((q,i)=>q.cat===weak&&g.ans[i]!==q.key),strong=by.map((n,i)=>n===3?i:-1).filter(i=>i>=0);
   const wrong=15-s,d=drill&&drill.done?drill:null;
   const drillBox=d?`<section class="mc-drill" role="status"><strong>${u.dRes(hits(d.ids.map(i=>byId[i]),d.ans),d.ids.length)}</strong><p>${nb(u.dKeep(s))}</p></section>`:'';
-  const acts=(wrong?btn('drill',u.drill(wrong),'sun'):'')+btn('next-set',u.nextSet(S.next[g.track]),wrong?'line':'sun','next')+btn('home',u.change,'line');
+  const acts=(wrong?btn('drill',u.drill(wrong),'sun'):'')+btn('next-set',nb(u.nextSet(setName(g.track,S.next[g.track]))),wrong?'line':'sun','next')+btn('home',u.change,'line');
   const row=(q,i)=>{const a=g.ans[i],ok=a===q.key,t=q[l];return `<details class="${ok?'ok':'bad'}"><summary>${ic(ok?I.ok:I.bad)}<span>${i+1}. ${nb(t.title)}</span><small>${ok?u.good:u.wrong}</small></summary><div><p class="q">${nb(t.q)}</p><p><b>${u.yours}</b> ${nb(t.options[a])}</p>${ok?'':`<p><b>${u.right}</b> ${nb(t.options[q.key])}</p>`}<p>${nb(t.why)}</p></div></details>`;};
-  paint(`<div class="mc-res">${drillBox}<section class="mc-win"><div class="mc-badge">${MONEY_CHECK_BADGE(rk,240)}</div><div><p class="mc-win-s">${nb(u.rSet(D.tracks[l][g.track],g.round))}</p><h2 data-focus><span class="sr">${u.rTitle}: </span>${nb(R[0])}</h2><p class="mc-nums"><b>${s}<i> / 15</i></b><b>${pct} %</b></p><p>${nb(R[1])}</p><p class="mc-win-n">${nb(u.rNote)}</p></div></section>
-  <div class="mc-row mc-acts">${acts}</div>${g.round===3?`<p class="mc-wrap">${nb(u.wrap)}</p>`:''}
+  paint(`<div class="mc-res">${drillBox}<section class="mc-win"><div class="mc-badge">${MONEY_CHECK_BADGE(rk,240)}</div><div><p class="mc-win-s">${nb(u.rSet(D.tracks[l][g.track],setName(g.track,g.round)))}</p><h2 data-focus><span class="sr">${u.rTitle}: </span>${nb(R[0])}</h2><p class="mc-nums"><b>${s}<i> / 15</i></b><b>${pct} %</b></p><p>${nb(R[1])}</p><p class="mc-win-n">${nb(u.rNote)}</p></div></section>
+  <div class="mc-row mc-acts">${acts}</div>${g.round===3?`<p class="mc-wrap">${nb(u.wrap(setName(g.track,1)))}</p>`:''}
   <div class="mc-cols"><section class="mc-panel"><h3>${nb(u.areas)}</h3><ul class="mc-areas">${by.map((n,i)=>`<li><span>${ic(CAT[i])}${nb(D.categories[l][i])}</span><b>${n} / 3</b><em aria-hidden="true">${[0,1,2].map(k=>`<i class="${k<n?'on':''}"></i>`).join('')}</em></li>`).join('')}</ul>${strong.length?`<p class="mc-strong"><b>${u.strong}.</b> ${nb(strong.length===5?u.all:u.strongP(strong.map(i=>D.categories[l][i]).join(', ')))}</p>`:''}</section>
   <section class="mc-panel mc-start"><h3>${miss?`${u.start}: ${nb(D.categories[l][weak])}`:u.bonus}</h3>${miss?`<p class="q">${nb(miss[l].q)}</p><p><b>${u.why}.</b> ${nb(miss[l].why)}</p><p><b>${u.tip}.</b> ${nb(D.coaching[l][weak][by[weak]])}</p><div class="mc-week"><b>${nb(u.week)}</b><p>${nb(D.challenges[l][g.track][weak])}</p></div>`:`<p>${nb(u.bonusP)}</p>`}</section></div>
   <section class="mc-share"><div class="mc-shot" id="mc-shot"></div><div><h3>${nb(u.sh)}</h3><p>${nb(u.shP)}</p><div class="mc-row" id="mc-sbtn">${btn('dl',u.shDl,'sun','down',' disabled')}${btn('link',u.shLink,'ghost','link')}</div><p class="mc-shint" id="mc-shint">${nb(u.shHintPc)}</p><p class="mc-toast" id="mc-toast" role="status"></p></div></section>
@@ -228,7 +229,7 @@ function goHome(){drill=null;view='home';pickSet=S.next.slice();home(true);}
 let wanted=null;
 const ACT={
   home:goHome,
-  set(b){const t=+b.dataset.t,r=+b.dataset.r;pickSet[t]=r;app.querySelectorAll(`.t${t} [role=radio]`).forEach(x=>{const on=+x.dataset.r===r;x.setAttribute('aria-checked',on);x.tabIndex=on?0:-1;});app.querySelector(`.t${t} .play span`).textContent=U().play(r);},
+  set(b){const t=+b.dataset.t,r=+b.dataset.r;pickSet[t]=r;app.querySelectorAll(`.t${t} [role=radio]`).forEach(x=>{const on=+x.dataset.r===r;x.setAttribute('aria-checked',on);x.tabIndex=on?0:-1;});},
   play(b){wanted=[+b.dataset.t,pickSet[+b.dataset.t]];if(S.game&&S.game.ans.length&&S.game.ans.length<15)openDlg('mc-rep');else start(...wanted);},
   'play-yes'(){start(...wanted);},
   resume(){drill=null;at=S.game.ans.length;ask(true);},

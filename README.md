@@ -4,7 +4,7 @@ Statický web pro GitHub Pages. Žádný build, žádný server, stačí nahrát
 
 ## Struktura
 
-- `/` `about/` `opportunities/` `lab/` `partners/` `contact/` - hlavní stránky
+- `/` `about/` `opportunities/` `completed-projects/` `lab/` `partners/` `contact/` - hlavní stránky
 - `lab/money-check/` - vzdělávací hra Money Check
 - `opportunities/<slug>/index.html` - stránka jedné příležitosti
 - `projects/<slug>/index.html` - stránka jednoho projektu (i dokončeného)
@@ -23,7 +23,7 @@ Statický web pro GitHub Pages. Žádný build, žádný server, stačí nahrát
 
 ## Přidání projektu (např. digital-grit)
 
-Stránky `projects/index.html` a `completed-projects/index.html` byly prázdné, proto jsou zatím odstraněné z webu i z menu. Šablona `projects/_template` zůstala. Až bude první projekt, obnov obě stránky z historie Gitu (commit `ec7b0ad`) a vrať odkazy do menu a patičky na všech stránkách.
+Stránka `projects/index.html` byla prázdná, proto je zatím odstraněná z webu i z menu. Šablona `projects/_template` a Dokončené projekty zůstaly. Až bude první probíhající projekt, obnov stránku z historie Gitu (commit `ec7b0ad`) a vrať odkaz do menu a patičky na všech stránkách.
 
 1. Zkopíruj `projects/_template` a přejmenuj na `digital-grit`.
 2. V `js/data.js` přidej záznam do `projects`. `status:"ongoing"` ho zobrazí v Projektech, `status:"completed"` v Dokončených projektech (adresa se nemění).
@@ -34,9 +34,10 @@ Texty se píší česky (`cs`) i anglicky (`en`). Pole `requirements` a `covered
 ## Momentum Lab a Money Check
 
 - `js/money-check-data.js` - jediný zdroj obsahu: 90 otázek, oblasti, hodnosti, tipy, týdenní úkoly a zdroje, vše česky i anglicky. `key` je pořadí správné možnosti od nuly (0 = první v zápisu), ve hře se možnosti zamíchají.
+- `sets` jsou názvy kol, v pořadí trasa a kolo (`round` 1 až 3).
 - `view` u otázky je grafické zadání (`r` účtenka, `t` cenovky, `m` modelová zpráva). Při změně částky v `q` změň i `view`.
 - `js/money-check.js` - pravidla hry, ukládání a obrázek pro Stories. `js/money-check-badges.js` - odznaky. `css/lab.css` - vzhled.
-- Rozehraná hra a číslo příští sady se ukládají jen v prohlížeči (localStorage, klíč `momentum-money-check`). Nic se neodesílá.
+- Rozehraná hra a číslo příštího kola se ukládají jen v prohlížeči (localStorage, klíč `momentum-money-check`). Nic se neodesílá.
 - Po úpravě souboru zvyš číslo `?v=` v odkazech na něj, jinak návštěvníkům zůstane stará verze.
 
 ## Úvod a O nás
