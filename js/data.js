@@ -30,7 +30,7 @@ const DATA={
        cs:{title:"Název", short:"Krátký popis", details:"Popis projektu."}, en:{title:"Title", short:"Short description", details:"Project description."}} */
   ],
   /* Portréty týmu na stránce O nás: doplň cestu, např. "images/team/samuel-jasensky.jpg". Prázdné = iniciály. */
-  portraits:{samuel:"", tereza:"", vasyl:"", edgar:""},
+  portraits:{samuel:"images/team/samuel-jasensky.webp", tereza:"images/team/tereza-langrova.webp", vasyl:"images/team/vasyl-fedurco.webp", edgar:"images/team/edgar-asatrjan.webp"},
   activities:[
     /* Jen skutečné místní akce. První se ukáže na stránce O nás i jako aktualita na úvodu.
        {photo:"images/activities/nazev.jpg", link:"reports/vystup.pdf",
