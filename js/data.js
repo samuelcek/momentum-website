@@ -1,7 +1,7 @@
-/* Návod je v README.md. slug = název složky stránky (např. opportunities/white-rainbow/). */
+/* Návod je v README.md. eu:true = logo EU u aktivity, dávej jen tam, kde ji EU opravdu financuje. slug = název složky stránky (např. opportunities/white-rainbow/). */
 const DATA={
   opportunities:[
-    {slug:"when-i-was-your-age", open:false,
+    {slug:"when-i-was-your-age", open:false, eu:true,
      hero:{cs:"images/opportunities/when-i-was-your-age/poster-cs.jpg", en:"images/opportunities/when-i-was-your-age/poster-en.jpg"},
      location:"Sărata Monteoru & Buzău",
      applyUrl:"https://forms.gle/sF9AjznCzPSEE2BZ6",
@@ -17,7 +17,7 @@ const DATA={
          requirements:["4 participants aged 18–25","1 group leader (18+)"],
          covered:["Accommodation, meals and the programme are covered by Erasmus+","Travel costs are reimbursed up to the Erasmus+ limit","Youthpass certificate for every participant"],
          cta:"Join us in Romania!", applyLabel:"Application and infopack"}},
-    /* {slug:"white-rainbow", open:true, hero:"images/opportunities/white-rainbow/hero.jpg",
+    /* {slug:"white-rainbow", open:true, eu:true, hero:"images/opportunities/white-rainbow/hero.jpg",
        country:"Česko", location:"Brandýs nad Labem", dates:"1.-8. 6. 2027", deadline:"15. 3. 2027",
        applyUrl:"https://odkaz-na-prihlasku", infopack:"reports/white-rainbow-infopack.pdf",
        cs:{title:"Název", short:"Krátký popis", details:"Podrobný popis.\n\nDalší odstavec.", requirements:["Věk 18-30","Z Evropy"], covered:["Ubytování","Strava","Cestovné do limitu"]},
@@ -25,7 +25,7 @@ const DATA={
   ],
   projects:[
     /* status: "ongoing" = stránka Projekty, "completed" = stránka Dokončené projekty
-       {slug:"digital-grit", status:"completed", hero:"images/projects/digital-grit/hero.jpg", location:"Brandýs nad Labem", dates:"1.-8. 6. 2026",
+       {slug:"digital-grit", status:"completed", eu:true, hero:"images/projects/digital-grit/hero.jpg", location:"Brandýs nad Labem", dates:"1.-8. 6. 2026",
        photos:["images/projects/digital-grit/1.jpg","images/projects/digital-grit/2.jpg"], report:"reports/digital-grit.pdf",
        cs:{title:"Název", short:"Krátký popis", details:"Popis projektu."}, en:{title:"Title", short:"Short description", details:"Project description."}} */
   ],

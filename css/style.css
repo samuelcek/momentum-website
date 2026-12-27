@@ -109,9 +109,9 @@ footer{background:var(--navy);color:#cfe0f6;margin-top:2rem}footer a{color:#fff;
 .ft{display:grid;grid-template-columns:1.6fr 1fr 1fr 1.2fr;gap:2rem;padding-top:3rem;padding-bottom:2rem}
 .ft .brand b{color:#fff}.ft .brand small{color:#9fb6d8}.ft .brand img{background:#fff;border-radius:10px;padding:3px}
 .ft-brand p{margin:1rem 0 0;font-size:.95rem;line-height:1.6}.ft h4{color:#fff;font-size:1rem;margin-bottom:.8rem}.ft-col a{display:block;padding:.2rem 0;font-size:.95rem}
-.ft-eu img{background:#fff;border-radius:10px;padding:.7rem .9rem;width:min(100%,17rem);height:auto}
+.eu{margin:1.2rem 0 0;width:min(100%,15rem)}.eu img{width:100%;height:auto}.card-b .eu{width:min(100%,11rem);margin:.9rem 0}
 .ft-bottom{border-top:1px solid rgba(255,255,255,.14);padding-top:1.1rem;padding-bottom:1.4rem;font-size:.88rem}
-@media(max-width:860px){.ft{grid-template-columns:1fr 1fr}.ft-brand,.ft-eu{grid-column:1/-1}}
+@media(max-width:860px){.ft{grid-template-columns:1fr 1fr}.ft-brand,.ft-soc{grid-column:1/-1}}
 @media(max-width:480px){.ft{grid-template-columns:1fr}.btn{width:100%}}
 /* scroll reveal (only when main.js is running) */
 @media(prefers-reduced-motion:no-preference){.js .rv{opacity:0;transform:translateY(24px);transition:opacity .7s ease,transform .7s cubic-bezier(.2,.7,.2,1)}.js .rv.in{opacity:1;transform:none}.rv-off .rv{opacity:1!important;transform:none!important}}
@@ -127,7 +127,7 @@ footer{background:var(--navy);color:#cfe0f6;margin-top:2rem}footer a{color:#fff;
 .soc-btn:hover{transform:translateY(-3px);box-shadow:0 12px 24px rgba(8,42,90,.25);background:var(--sun);color:var(--navy)}.soc-btn:hover svg{transform:scale(1.12) rotate(-4deg)}
 .soc{display:flex;gap:.7rem;margin-top:.3rem}.soc a{width:2.6rem;height:2.6rem;border-radius:50%;display:grid;place-items:center;background:rgba(255,255,255,.12);color:#fff;transition:background .2s,color .2s,transform .2s}
 .soc a:hover{background:var(--sun);color:var(--navy);transform:translateY(-2px);text-decoration:none}.soc svg{width:1.3rem;height:1.3rem}
-.ft-eu h4{margin:1.3rem 0 .6rem}.contact .sl{font-size:1.1rem;margin:1.6rem 0 0}.contact .soc-row{justify-content:flex-start;margin-top:.8rem}
+.contact .sl{font-size:1.1rem;margin:1.6rem 0 0}.contact .soc-row{justify-content:flex-start;margin-top:.8rem}
 .legal h4{font-size:1.05rem;margin:1.3rem 0 .3rem;color:var(--navy)}.legal p,.legal li{max-width:44rem}
 @media(max-width:480px){.soc-btn{width:100%;justify-content:center}}
 

@@ -29,6 +29,8 @@ Stránka `projects/index.html` byla prázdná, proto je zatím odstraněná z we
 2. V `js/data.js` přidej záznam do `projects`. `status:"ongoing"` ho zobrazí v Projektech, `status:"completed"` v Dokončených projektech (adresa se nemění).
 3. Fotky do `images/projects/digital-grit/`, PDF report do `reports/` a cesty uveď v `photos` a `report`.
 
+Logo „Spolufinancováno Evropskou unií“ není v patičce. Zobrazí se u příležitosti nebo projektu, který má v `js/data.js` nastavené `eu:true`. Nastavuj ho jen tam, kde aktivitu EU opravdu financuje.
+
 Texty se píší česky (`cs`) i anglicky (`en`). Pole `requirements` a `covered` jsou seznamy odrážek.
 
 ## Momentum Lab a Money Check
