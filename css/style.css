@@ -172,3 +172,9 @@ footer{background:var(--navy);color:#cfe0f6;margin-top:2rem}footer a{color:#fff;
 @media(max-width:860px){.hero2 .wrap,.split,.duo{grid-template-columns:minmax(0,1fr)}.people,.ideas{grid-template-columns:1fr}}
 @media(max-width:860px){.facts{grid-template-columns:1fr 1fr}}
 @media(max-width:600px){.facts{grid-template-columns:1fr;gap:.55rem;padding:1.1rem 1.2rem}.facts>div{display:grid;grid-template-columns:8.5rem minmax(0,1fr);gap:.6rem;align-items:baseline}.band-btns .btn{width:100%}}
+
+/* upoutávka na Momentum Lab */
+.lab-tease{padding-top:0!important}.lab-tease .band{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,.7fr);background:radial-gradient(520px 340px at 86% 45%,#2b86de,transparent 70%),linear-gradient(135deg,#061f47,var(--blue))}
+.lab-tease h2{font-size:clamp(2rem,4.6vw,3.2rem)}.lab-tease img{width:100%;max-width:21rem;height:auto;justify-self:center;margin:-1rem 0}.lab-line{margin:.8rem 0 0}
+@media(max-width:700px){.lab-tease .band{grid-template-columns:minmax(0,1fr)}.lab-tease img{order:-1;max-width:14rem;margin:0}}
+@media(max-width:380px){.contact{padding:1.3rem}}
